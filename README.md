@@ -1,7 +1,6 @@
 # FUNDAMENTALS-OF-ENVIRONMENTAL-DATA-SCIENCE-LAB-WORK
 ## Experiment 1 
 - Creating a Dummy Repository in Github and initializing a Readme file.
-- 
 ## Experiment 2
 # LINE PLOTS AND SCATTER PLOTS
 
